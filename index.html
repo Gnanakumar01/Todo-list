@@ -1,23 +1,30 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
 <link rel="stylesheet" href="assets/css/style.css">
+
 <body>
     <div class="container">
         <h1>To do List</h1>
         <div>
-            <input type="text">
-            <select name="" id="">
-                <option value="">Pending</option>
-                <option value="">Completed</option>
+            <input type="text" id="taskInput" placeholder="Add a new task">
+            <select id="taskStatus">
+                <option>Pending</option>
+                <option>Completed</option>
             </select>
-            <button>AddTask</button>
-            <button>DeleteTask</button>
+            <button class="add" id="addBtn">AddTask</button>
+            <button class="delete" id="deleteAllBtn">Delete All</button>
         </div>
+
+        <ul id="taskList">
+
+        </ul>
     </div>
 </body>
+<script src="assets/js/script.js"></script>
 </html>

@@ -1,11 +1,74 @@
-*{
+* {
     margin: 0px;
     padding: 0px;
     box-sizing: border-box;
 }
-.container{
-    border: 2px solid black;
-    h1{
+
+body {
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background-color: white;
+    padding: 20px 10px;
+    border-radius: 8px;
+
+    h1 {
         text-align: center;
+        padding-bottom: 10px;
+    }
+
+    .add {
+        padding: 5px;
+        background-color: green;
+        border: none;
+        border-radius: 5px;
+        color: white;
+        cursor: pointer;
+    }
+
+    .delete {
+        padding: 5px;
+        background-color: red;
+        border: none;
+        border-radius: 5px;
+        color: white;
+        cursor: pointer;
+    }
+
+    input {
+        padding: 3px;
+
+        &:focus {
+            outline-color: rgb(21, 187, 242);
+        }
+    }
+
+    select {
+        padding: 4px;
+
+        &:focus {
+            outline-color: rgb(21, 187, 242);
+        }
+    }
+    #taskList{
+        list-style: none;
+        
+            border: 1px sold gray;
+            padding: 5px;
+        
+
+        #deleteTaskBtn{
+            background-color: red;
+            border: none;
+            color: white;
+            padding: 5px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
     }
 }
